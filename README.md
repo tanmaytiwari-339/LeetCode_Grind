@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0501-find-mode-in-binary-search-tree](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0785-is-graph-bipartite) |
 | [0979-distribute-coins-in-binary-tree](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0979-distribute-coins-in-binary-tree) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0785-is-graph-bipartite) |
 ## Database
 |  |
 | ------- |
@@ -304,12 +306,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0785-is-graph-bipartite) |
 ## Graph Theory
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0785-is-graph-bipartite) |
 ## Topological Sort
 |  |
 | ------- |
@@ -319,4 +323,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0207-course-schedule) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
