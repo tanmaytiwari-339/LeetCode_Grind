@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0724-find-pivot-index) |
+| [0990-satisfiability-of-equality-equations](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0990-satisfiability-of-equality-equations) |
 | [1352-product-of-the-last-k-numbers](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -288,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0990-satisfiability-of-equality-equations](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0990-satisfiability-of-equality-equations) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Design
@@ -307,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0547-number-of-provinces](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0785-is-graph-bipartite) |
+| [0990-satisfiability-of-equality-equations](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0990-satisfiability-of-equality-equations) |
 ## Graph Theory
 |  |
 | ------- |
@@ -314,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0785-is-graph-bipartite) |
+| [0990-satisfiability-of-equality-equations](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0990-satisfiability-of-equality-equations) |
 ## Topological Sort
 |  |
 | ------- |
