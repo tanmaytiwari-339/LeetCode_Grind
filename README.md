@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0785-is-graph-bipartite) |
 | [0979-distribute-coins-in-binary-tree](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0979-distribute-coins-in-binary-tree) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/1305-all-elements-in-two-binary-search-trees) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Search Tree
 |  |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0785-is-graph-bipartite) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/1319-number-of-operations-to-make-network-connected) |
 ## Database
 |  |
 | ------- |
@@ -310,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0785-is-graph-bipartite) |
 | [0990-satisfiability-of-equality-equations](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0990-satisfiability-of-equality-equations) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/1319-number-of-operations-to-make-network-connected) |
 ## Graph Theory
 |  |
 | ------- |
@@ -318,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0785-is-graph-bipartite) |
 | [0990-satisfiability-of-equality-equations](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0990-satisfiability-of-equality-equations) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/1319-number-of-operations-to-make-network-connected) |
 ## Topological Sort
 |  |
 | ------- |
