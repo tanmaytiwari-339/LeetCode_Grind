@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0836-rectangle-overlap) |
 | [1352-product-of-the-last-k-numbers](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0501-find-mode-in-binary-search-tree](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0672-bulb-switcher-ii) |
 | [0785-is-graph-bipartite](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0785-is-graph-bipartite) |
 | [0979-distribute-coins-in-binary-tree](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0979-distribute-coins-in-binary-tree) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/1305-all-elements-in-two-binary-search-trees) |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0260-single-number-iii) |
+| [0672-bulb-switcher-ii](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0672-bulb-switcher-ii) |
 ## DP on Trees
 |  |
 | ------- |
@@ -202,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0672-bulb-switcher-ii) |
 | [0785-is-graph-bipartite](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0785-is-graph-bipartite) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/1319-number-of-operations-to-make-network-connected) |
 ## Database
