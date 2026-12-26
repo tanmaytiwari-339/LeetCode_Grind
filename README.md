@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2747-count-zero-request-servers](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/2747-count-zero-request-servers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3842-toggle-light-bulbs](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/3842-toggle-light-bulbs) |
 ## Binary Tree
 |  |
 | ------- |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2747-count-zero-request-servers](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/2747-count-zero-request-servers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/3483-unique-3-digit-even-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/3842-toggle-light-bulbs) |
 ## Recursion
 |  |
 | ------- |
@@ -237,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/2295-replace-elements-in-an-array) |
 | [2326-spiral-matrix-iv](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/2326-spiral-matrix-iv) |
 | [3360-stone-removal-game](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
