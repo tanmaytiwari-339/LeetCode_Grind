@@ -347,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0785-is-graph-bipartite) |
 | [0990-satisfiability-of-equality-equations](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0990-satisfiability-of-equality-equations) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1791-find-center-of-star-graph](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/1791-find-center-of-star-graph) |
 ## Topological Sort
 |  |
 | ------- |
