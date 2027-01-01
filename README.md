@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0059-spiral-matrix-ii) |
 | [0078-subsets](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0078-subsets) |
 | [0137-single-number-ii](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0137-single-number-ii) |
+| [0152-maximum-product-subarray](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0229-majority-element-ii) |
@@ -274,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0055-jump-game) |
+| [0152-maximum-product-subarray](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0152-maximum-product-subarray) |
 | [0435-non-overlapping-intervals](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0435-non-overlapping-intervals) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 ## Greedy
