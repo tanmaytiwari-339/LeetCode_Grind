@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0278-first-bad-version) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0704-binary-search](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0704-binary-search) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/1305-all-elements-in-two-binary-search-trees) |
@@ -375,4 +376,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
