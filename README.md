@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0055-jump-game) |
 | [0059-spiral-matrix-ii](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0059-spiral-matrix-ii) |
+| [0075-sort-colors](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0078-subsets) |
 | [0137-single-number-ii](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0137-single-number-ii) |
 | [0152-maximum-product-subarray](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0152-maximum-product-subarray) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0027-remove-element) |
+| [0075-sort-colors](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0075-sort-colors) |
 | [0160-intersection-of-two-linked-lists](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0234-palindrome-linked-list) |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0229-majority-element-ii) |
 | [0435-non-overlapping-intervals](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0435-non-overlapping-intervals) |
@@ -311,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0455-assign-cookies) |
 ## String
 |  |
@@ -380,4 +384,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0278-first-bad-version) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/tanmaytiwari-339/LeetCode_Grind/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
